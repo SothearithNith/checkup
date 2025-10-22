@@ -1,0 +1,77 @@
+# Build results
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio files
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider IDE files
+.idea/
+*.sln.iml
+
+# Visual Studio Code
+.history/
+.vscode/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+packages/
+**/packages/*
+!**/packages/build/
+*.nuget.props
+*.nuget.targets
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.old
+
+# Test results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.trx
+*.coverage
+*.coveragexml
+
+# Publish output
+publish/
+artifacts/
+
+# Configuration files
+appsettings.*.json
+secrets.json
+*.dbmdl
+
+# User-specific files
+*.rsuser
+*.userprefs
+*.suo
+*.user
+
+# Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Mac/Linux files
+.DS_Store
+*.swp
+*~
+Thumbs.db
+
+# ASP.NET specific
+wwwroot/lib/
+node_modules/
+bower_components/
+dist/
+bundle/
